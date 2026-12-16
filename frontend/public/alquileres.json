@@ -1,5 +1,5 @@
 {
-    "last_updated": "16/12/2026 09:24",
+    "last_updated": "16/12/2026 22:07",
     "data": [
         {
             "url": "https://www.infocasas.com.uy/alquiler-casa-de-2-dormitorios-con-parrillero-privado-y-aire-acondicionado-confort-y-seguridad-garantizados/194657093",
@@ -168,6 +168,19 @@
             "tiene_telefono": false,
             "whatsapp_link": "",
             "imagen_url": "https://cdn2.infocasas.com.uy/repo/img/th.outside384x275.6b1c08911f076_infocdn__da8d237b0824f4fa242612c1e999c26cjpg.jpg",
+            "es_dueno": false
+        },
+        {
+            "url": "https://www.infocasas.com.uy/alquiler-de-2-casas/194752559",
+            "titulo": "Alquiler de 2 casas",
+            "id": "194752559",
+            "detalles": "se trata de 2 propiedades en el mismo terreno de isopanel, cuentan con 2 dormitorios, comedor con cocina incorporada, baño completo y el terreno totalmente cercado, están ubicadas en la zona del paraje La Montañesa en el km 34.500 de ruta 34, con un muy buen acceso a ruta 8 como asi tambien a ruta interbalnearia, es un barrio nuevo junto a la escuela de la zona y con muchos comercios alrededor, ideal para aquellas personas que quieran invertir para renta ya que una de ellas está alquilada.  Referencia Interna : Tera-23302",
+            "moneda": "$",
+            "precio": "15.000",
+            "area_m2": "60",
+            "tiene_telefono": false,
+            "whatsapp_link": "",
+            "imagen_url": "https://cdn2.infocasas.com.uy/repo/img/th.outside384x275.6b22d8aec64cc_infocdn__73bdc80201beeac95785038055e4a4b5jpg.jpg",
             "es_dueno": false
         }
     ]
