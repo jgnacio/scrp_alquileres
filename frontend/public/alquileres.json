@@ -1,5 +1,5 @@
 {
-    "last_updated": "22/12/2026 02:31",
+    "last_updated": "22/12/2026 20:17",
     "data": [
         {
             "url": "https://www.infocasas.com.uy/alquiler-casa-de-2-dormitorios-con-parrillero-privado-y-aire-acondicionado-confort-y-seguridad-garantizados/194657093",
@@ -9,8 +9,8 @@
             "moneda": "$",
             "precio": "19.000",
             "area_m2": "30",
-            "tiene_telefono": false,
-            "whatsapp_link": "",
+            "tiene_telefono": true,
+            "whatsapp_link": "Sí",
             "imagen_url": "https://cdn2.infocasas.com.uy/repo/img/th.outside384x275.6b061f715fbbd_infocdn__qdw7elgvw91dt8aicqdi7idzds2wk15d6jidbpjujpg.jpg",
             "es_dueno": false
         },
@@ -35,8 +35,8 @@
             "moneda": "$",
             "precio": "19.000",
             "area_m2": "45",
-            "tiene_telefono": false,
-            "whatsapp_link": "",
+            "tiene_telefono": true,
+            "whatsapp_link": "Sí",
             "imagen_url": "https://cdn2.infocasas.com.uy/repo/img/th.outside384x275.376_95455_825.jpg",
             "es_dueno": false
         },
@@ -48,8 +48,8 @@
             "moneda": "$",
             "precio": "19.000",
             "area_m2": "45",
-            "tiene_telefono": false,
-            "whatsapp_link": "",
+            "tiene_telefono": true,
+            "whatsapp_link": "Sí",
             "imagen_url": "https://cdn2.infocasas.com.uy/repo/img/th.outside384x275.6b0733cbed820_infocdn__ddaeacb9-de9d-4c9c-a131-356413b6e610-wmjpeg.jpeg",
             "es_dueno": false
         },
@@ -61,8 +61,8 @@
             "moneda": "$",
             "precio": "18.500",
             "area_m2": "40",
-            "tiene_telefono": false,
-            "whatsapp_link": "",
+            "tiene_telefono": true,
+            "whatsapp_link": "Sí",
             "imagen_url": "https://cdn2.infocasas.com.uy/repo/img/th.outside384x275.6b0ece2943f5d_infocdn__nuejcsbp9d34jgibtiqpr77arln0jrnkmcfbbqoojpg.jpg",
             "es_dueno": false
         },
@@ -87,8 +87,8 @@
             "moneda": "$",
             "precio": "17.900",
             "area_m2": "45",
-            "tiene_telefono": false,
-            "whatsapp_link": "",
+            "tiene_telefono": true,
+            "whatsapp_link": "Sí",
             "imagen_url": "https://cdn2.infocasas.com.uy/repo/img/th.outside384x275.6b2144ae84d20_infocdn__f5e573b65b6e150aa06451a425dd7d33jpg.jpg",
             "es_dueno": false
         },
@@ -100,8 +100,8 @@
             "moneda": "$",
             "precio": "17.000",
             "area_m2": "48",
-            "tiene_telefono": false,
-            "whatsapp_link": "",
+            "tiene_telefono": true,
+            "whatsapp_link": "Sí",
             "imagen_url": "https://cdn2.infocasas.com.uy/repo/img/th.outside384x275.6b2576408685d_infocdn__ms4uqxcoqlpmv2mpt5etykmnbt6ur8gmn3c7vrjgjpg.jpg",
             "es_dueno": false
         },
@@ -113,8 +113,8 @@
             "moneda": "$",
             "precio": "15.900",
             "area_m2": "2400",
-            "tiene_telefono": false,
-            "whatsapp_link": "",
+            "tiene_telefono": true,
+            "whatsapp_link": "Sí",
             "imagen_url": "https://cdn2.infocasas.com.uy/repo/img/th.outside384x275.6ae1e61f01549_infocdn__3117961jpg.jpg",
             "es_dueno": false
         },
@@ -126,8 +126,8 @@
             "moneda": "$",
             "precio": "15.500",
             "area_m2": "45",
-            "tiene_telefono": false,
-            "whatsapp_link": "",
+            "tiene_telefono": true,
+            "whatsapp_link": "Sí",
             "imagen_url": "https://cdn2.infocasas.com.uy/repo/img/th.outside384x275.ca9e5fd5aad6a38cc8e8e7624ca400e2ee3e6c3a.jpg",
             "es_dueno": false
         },
@@ -152,8 +152,8 @@
             "moneda": "$",
             "precio": "15.000",
             "area_m2": "60",
-            "tiene_telefono": false,
-            "whatsapp_link": "",
+            "tiene_telefono": true,
+            "whatsapp_link": "Sí",
             "imagen_url": "https://cdn2.infocasas.com.uy/repo/img/th.outside384x275.6b22d8aec64cc_infocdn__73bdc80201beeac95785038055e4a4b5jpg.jpg",
             "es_dueno": false
         }
