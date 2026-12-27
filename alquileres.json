@@ -1,5 +1,5 @@
 {
-    "last_updated": "26/12/2026 18:42",
+    "last_updated": "27/12/2026 00:18",
     "data": [
         {
             "url": "https://www.infocasas.com.uy/alquiler-casa-de-2-dormitorios-con-parrillero-privado-y-aire-acondicionado-confort-y-seguridad-garantizados/194657093",
@@ -132,19 +132,6 @@
             "es_dueno": false
         },
         {
-            "url": "https://www.infocasas.com.uy/alquiler-terreno-en-neptunia-sur-1750m2/194733224",
-            "titulo": "Alquiler terreno en neptunia sur, 1750m2",
-            "id": "194733224",
-            "detalles": "Se alquila terreno esquina en Neptunia sur, sobre Ruta 10  - 1750 m2, 50 metros de frente a Ruta 10  - precio: 15.000 pesos mensuales  garantía de Sura  La inmobiliaria interviene exclusivamente en la comercialización de los inmuebles, sin asumir responsabilidad por su situación jurídica, documental o administrativa, ni por sus condiciones físicas, constructivas o de conservación, cuya constatación y evaluación corresponde al interesado, con el debido asesoramiento de los profesionales a quienes compete su análisis y verificación.  Los asesores integran la red comercial de la inmobiliaria y desarrollan su actividad bajo un régimen de gestión independiente.  Referencia Interna : Tera-5120",
-            "moneda": "$",
-            "precio": "15.000",
-            "area_m2": "1750",
-            "tiene_telefono": false,
-            "whatsapp_link": "",
-            "imagen_url": "https://cdn2.infocasas.com.uy/repo/img/th.outside384x275.6b1c08911f076_infocdn__da8d237b0824f4fa242612c1e999c26cjpg.jpg",
-            "es_dueno": false
-        },
-        {
             "url": "https://www.infocasas.com.uy/alquiler-de-2-casas/194752559",
             "titulo": "Alquiler de 2 casas",
             "id": "194752559",
@@ -155,6 +142,19 @@
             "tiene_telefono": true,
             "whatsapp_link": "Sí",
             "imagen_url": "https://cdn2.infocasas.com.uy/repo/img/th.outside384x275.6b22d8aec64cc_infocdn__73bdc80201beeac95785038055e4a4b5jpg.jpg",
+            "es_dueno": false
+        },
+        {
+            "url": "https://www.infocasas.com.uy/alquiler-terreno-en-neptunia-sur-1750m2/194733224",
+            "titulo": "Alquiler terreno en neptunia sur, 1750m2",
+            "id": "194733224",
+            "detalles": "Se alquila terreno esquina en Neptunia sur, sobre Ruta 10  - 1750 m2, 50 metros de frente a Ruta 10  - precio: 15.000 pesos mensuales  garantía de Sura  La inmobiliaria interviene exclusivamente en la comercialización de los inmuebles, sin asumir responsabilidad por su situación jurídica, documental o administrativa, ni por sus condiciones físicas, constructivas o de conservación, cuya constatación y evaluación corresponde al interesado, con el debido asesoramiento de los profesionales a quienes compete su análisis y verificación.  Los asesores integran la red comercial de la inmobiliaria y desarrollan su actividad bajo un régimen de gestión independiente.  Referencia Interna : Tera-5120",
+            "moneda": "$",
+            "precio": "15.000",
+            "area_m2": "1750",
+            "tiene_telefono": false,
+            "whatsapp_link": "",
+            "imagen_url": "https://cdn2.infocasas.com.uy/repo/img/th.outside384x275.6b1c08911f076_infocdn__da8d237b0824f4fa242612c1e999c26cjpg.jpg",
             "es_dueno": false
         }
     ]
